@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ahmad Imran | Full Stack Web Developer</title>
+<meta name="description" content="Portfolio of Ahmad Imran, a Full Stack Web Developer and BS Software Engineering student at Riphah International University, building modern, responsive web applications.">
+<meta name="author" content="Ahmad Imran">
+<meta name="theme-color" content="#071B36">
+<!-- Open Graph. TODO: replace the URL and image after you deploy -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ahmad Imran | Full Stack Web Developer">
+<meta property="og:description" content="Modern, responsive and user-friendly web applications by Ahmad Imran.">
+<meta property="og:image" content="assets/images/profile.png">
+<meta property="og:url" content="https://your-domain.com/">
+<meta name="twitter:card" content="summary_large_image">
+<!-- Favicon placeholder: put your icon in assets/icons/favicon.png -->
+<link rel="icon" href="assets/icons/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#home">Skip to content</a>
+
+<div id="loader" aria-hidden="true"><div class="loader-ring"></div><p>Ahmad Imran</p></div>
+<div id="progress" aria-hidden="true"></div>
+<canvas id="particles" aria-hidden="true"></canvas>
+<div class="orb orb-1" data-speed="0.12" aria-hidden="true"></div>
+<div class="orb orb-2" data-speed="-0.08" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#home" class="logo" aria-label="Ahmad Imran home">&lt;Ahmad<span>/&gt;</span></a>
+    <nav aria-label="Primary">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <span class="indicator" id="indicator"></span>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle dark and light theme"><i class="fa-solid fa-sun"></i><i class="fa-solid fa-moon"></i></button>
+      <button class="icon-btn burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <span class="badge"><i class="fa-solid fa-circle"></i> BS Software Engineering Student</span>
+      <p class="hello hero-in" style="--d:.1s">Salam, I'm</p>
+      <h1 class="gradient-text hero-in" style="--d:.2s">Ahmad Imran</h1>
+      <h2 class="role hero-in" style="--d:.3s">Full Stack Web Developer</h2>
+      <p class="typing hero-in" style="--d:.4s" aria-live="off">I'm a <span id="typed"></span><span class="caret"></span></p>
+      <p class="lead hero-in" style="--d:.5s">I build modern, responsive and user-friendly web applications, turning creative ideas into functional digital experiences.</p>
+      <div class="cta hero-in" style="--d:.6s">
+        <a href="#projects" class="btn btn-primary magnetic"><i class="fa-solid fa-rocket"></i> Explore My Work</a>
+        <a href="#contact" class="btn btn-ghost magnetic"><i class="fa-solid fa-paper-plane"></i> Contact Me</a>
+      </div>
+      <div class="socials hero-in" style="--d:.7s">
+        <a href="https://www.linkedin.com/in/ahmad-imran-here/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://github.com/imahmadimranhere-git" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://wa.me/923335822910" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="mailto:imahmadimran.here@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+    <div class="hero-visual hero-in" style="--d:.4s">
+      <div class="avatar-wrap gradient-border">
+        <!-- Save your photograph as assets/images/profile.png -->
+        <img src="assets/images/profile.png" alt="Portrait of Ahmad Imran" class="img-fit" width="440" height="440" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <span class="ph-label">Add assets/images/profile.png</span>
+      </div>
+      <span class="float-chip chip-a"><i class="devicon-react-original colored"></i> React</span>
+      <span class="float-chip chip-b"><i class="devicon-nodejs-plain colored"></i> Node.js</span>
+      <span class="float-chip chip-c"><i class="devicon-mongodb-plain colored"></i> MongoDB</span>
+    </div>
+  </div>
+  <a href="#about" class="scroll-hint" aria-label="Scroll to About"><i class="fa-solid fa-chevron-down"></i></a>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <div class="container about-grid">
+    <div class="reveal about-visual">
+      <div class="glass gradient-border visual-card">
+        <i class="fa-solid fa-laptop-code"></i>
+        <p>Building the web, one component at a time.</p>
+      </div>
+      <div class="glass edu-card">
+        <i class="fa-solid fa-graduation-cap"></i>
+        <div><strong>BS Software Engineering</strong><span>Riphah International University</span><em>Currently Studying</em></div>
+      </div>
+    </div>
+    <div class="reveal about-text">
+      <h2 class="section-title">About Me</h2>
+      <p>I am Ahmad Imran, a passionate Full Stack Web Developer currently pursuing a BS in Software Engineering at Riphah International University. I specialize in building modern, responsive, user-friendly, and visually engaging web applications. I enjoy transforming creative ideas into functional digital experiences using modern web technologies.</p>
+      <h3>My Journey</h3>
+      <p>My journey started with HTML, CSS and JavaScript, and grew into full stack development with the MERN stack. Alongside my degree, I keep learning by building and refining my own work.</p>
+      <h3>Passion</h3>
+      <p>I enjoy the mix of logic and creativity in programming, from clean code to interfaces that feel good to use.</p>
+      <h3>Goals</h3>
+      <p>I want to keep growing as a full stack developer, build complete web applications end to end, and write code that is clean, scalable and well designed.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+  <div class="container">
+    <h2 class="section-title center reveal">Technical Skills</h2>
+    <p class="section-sub reveal">The technologies I work with to build modern, scalable web applications.</p>
+
+    <h3 class="group-title reveal">Frontend</h3>
+    <div class="skill-grid">
+      <article class="glass skill reveal"><i class="devicon-html5-plain colored"></i><h4>HTML5</h4><span class="meter"></span></article>
+      <article class="glass skill reveal"><i class="devicon-css3-plain colored"></i><h4>CSS3</h4><span class="meter"></span></article>
+      <article class="glass skill reveal"><i class="devicon-javascript-plain colored"></i><h4>JavaScript</h4><span class="meter"></span></article>
+      <article class="glass skill reveal"><i class="devicon-bootstrap-plain colored"></i><h4>Bootstrap</h4><span class="meter"></span></article>
+      <article class="glass skill reveal"><i class="devicon-tailwindcss-original colored"></i><h4>Tailwind CSS</h4><span class="meter"></span></article>
+    </div>
+
+    <h3 class="group-title reveal">Full Stack Development</h3>
+    <div class="skill-grid">
+      <article class="glass skill reveal"><i class="fa-solid fa-layer-group grad-icon"></i><h4>MERN Stack</h4><span class="meter"></span></article>
+      <article class="glass skill reveal"><i class="devicon-mongodb-plain colored"></i><h4>MongoDB</h4><span class="meter"></span></article>
+      <article class="glass skill reveal"><i class="devicon-express-original"></i><h4>Express.js</h4><span class="meter"></span></article>
+      <article class="glass skill reveal"><i class="devicon-react-original colored"></i><h4>React.js</h4><span class="meter"></span></article>
+      <article class="glass skill reveal"><i class="devicon-nodejs-plain colored"></i><h4>Node.js</h4><span class="meter"></span></article>
+    </div>
+
+    <h3 class="group-title reveal">Tools &amp; Technologies</h3>
+    <div class="skill-grid">
+      <article class="glass skill reveal"><i class="devicon-git-plain colored"></i><h4>Git</h4><span class="meter"></span></article>
+      <article class="glass skill reveal"><i class="devicon-github-original"></i><h4>GitHub</h4><span class="meter"></span></article>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+  <div class="container">
+    <h2 class="section-title center reveal">Projects</h2>
+    <p class="section-sub reveal">Real-world web applications and platforms crafted for clients and businesses.</p>
+    
+    <div class="project-grid">
+      <!-- PROJECT 1: Highland Properties -->
+      <article class="glass project reveal" data-tilt>
+        <div class="thumb">
+          <img
+            src="assets/images/project-1.png"
+            alt="Highland Properties Website Preview"
+            class="img-fit"
+            loading="lazy"
+            width="640"
+            height="400"
+          >
+        </div>
+        <div class="p-body">
+          <span class="badge small">Real Estate Website</span>
+          <h3>Highland Properties</h3>
+          <p>A professional real estate platform developed using Laravel, allowing users to explore residential and commercial properties, view property details, and manage property listings through an easy-to-use interface.</p>
+          <ul class="tags">
+            <li>HTML</li>
+            <li>JavaScript</li>
+            <li>Bootstrap</li>
+            <li>PHP</li>
+            <li>Laravel</li>
+            <li>MySQL</li>
+            <li>Real Estate</li>
+            <li>Properties</li>
+          </ul>
+          <a
+            href="https://highlandproperties.pk/"
+            class="btn btn-primary btn-sm"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            Live Demo
+          </a>
+        </div>
+      </article>
+
+      <!-- PROJECT 2: ZNS Tourism -->
+      <article class="glass project reveal" data-tilt>
+        <div class="thumb">
+          <img
+            src="assets/images/project-2.png"
+            alt="ZNS Tourism Website Preview"
+            class="img-fit"
+            loading="lazy"
+            width="640"
+            height="400"
+          >
+        </div>
+        <div class="p-body">
+          <span class="badge small">Tourism &amp; Travel Website</span>
+          <h3>ZNS Tourism</h3>
+          <p>A professional tourism platform designed to showcase Dubai travel experiences, including desert safaris, city tours, adventure activities, and cruise packages, with an easy-to-use interface for exploring tours and booking enquiries.</p>
+          <ul class="tags">
+            <li>React</li>
+            <li>JavaScript</li>
+            <li>Tailwind</li>
+            <li>MongoDB</li>
+            <li>Tourism</li>
+            <li>Travel</li>
+            <li>Tour Booking</li>
+            <li>Dubai</li>
+          </ul>
+          <a
+            href="https://znstourism.com/"
+            class="btn btn-primary btn-sm"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            Live Demo
+          </a>
+        </div>
+      </article>
+
+      <!-- PROJECT 3: MACARS Rental -->
+      <article class="glass project reveal" data-tilt>
+        <div class="thumb">
+          <img
+            src="assets/images/project-3.png"
+            alt="MACARS Rental Website Preview"
+            class="img-fit"
+            loading="lazy"
+            width="640"
+            height="400"
+          >
+        </div>
+        <div class="p-body">
+          <span class="badge small">Car Rental Website</span>
+          <h3>MACARS Rental</h3>
+          <p>
+            A modern car rental platform designed to showcase available
+            vehicles, provide detailed car information, and help customers
+            explore rental options. Features a user-friendly interface
+            for browsing cars and making rental enquiries with ease.
+          </p>
+          <ul class="tags">
+            <li>HTML</li>
+            <li>Bootstrap</li>
+            <li>JavaScript</li>
+            <li>PHP</li>
+            <li>MySQL</li>
+            <li>Car Rental</li>
+            <li>Vehicle Booking</li>
+            <li>Web Development</li>
+          </ul>
+          <a
+            href="https://macarsrental.com/"
+            class="btn btn-primary btn-sm"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            Live Demo
+          </a>
+        </div>
+      </article>
+
+      <!-- PROJECT 4: Haseeb Brothers Oil Traders -->
+      <article class="glass project reveal" data-tilt>
+        <div class="thumb">
+          <img
+            src="assets/images/project-4.png"
+            alt="Haseeb Brothers Oil Traders Website Preview"
+            class="img-fit"
+            loading="lazy"
+            width="640"
+            height="400"
+          >
+        </div>
+        <div class="p-body">
+          <span class="badge small">Business &amp; Trading Website</span>
+          <h3>Haseeb Brothers Oil Traders</h3>
+          <p>
+            A professional business website developed to showcase
+            automotive lubricants, engine oils, and wholesale
+            distribution services. Features multiple product
+            categories, brand information, business details,
+            and an easy-to-use enquiry system for customers.
+          </p>
+          <ul class="tags">
+            <li>Business Website</li>
+            <li>Lubricants</li>
+            <li>Product Showcase</li>
+            <li>Wholesale</li>
+          </ul>
+          <a
+            href="https://haseebbrothersoiltraders.com/"
+            class="btn btn-primary btn-sm"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            Live Demo
+          </a>
+        </div>
+      </article>
+
+      <!-- PROJECT 5: Galladar -->
+      <article class="glass project reveal" data-tilt>
+        <div class="thumb">
+          <img
+            src="assets/images/project-5.png"
+            alt="Galladar Website Preview"
+            class="img-fit"
+            loading="lazy"
+            width="640"
+            height="400"
+          >
+        </div>
+        <div class="p-body">
+          <span class="badge small">POS &amp; Business Management</span>
+          <h3>Galladar</h3>
+          <p>
+            A modern business management platform designed for retail
+            shops and wholesalers. It offers billing, inventory
+            management, customer accounts, sales tracking, and
+            online ordering features through an easy-to-use interface.
+          </p>
+          <ul class="tags">
+            <li>POS System</li>
+            <li>Inventory</li>
+            <li>Business Management</li>
+            <li>E-Commerce</li>
+            <li>MERN Stack</li>
+          </ul>
+          <a
+            href="https://galladar.com/"
+            class="btn btn-primary btn-sm"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            Live Demo
+          </a>
+        </div>
+      </article>
+
+      <!-- PROJECT 6: Tarnol Rent A Car -->
+      <article class="glass project reveal" data-tilt>
+        <div class="thumb">
+          <img
+            src="assets/images/project-6.png"
+            alt="Tarnol Rent A Car Website Preview"
+            class="img-fit"
+            loading="lazy"
+            width="640"
+            height="400"
+          >
+        </div>
+        <div class="p-body">
+          <span class="badge small">Car Rental Website</span>
+          <h3>Tarnol Rent A Car</h3>
+          <p>
+            A professional car rental platform designed to showcase
+            different vehicles and rental services. It helps customers
+            explore available cars, discover rental options, and
+            make booking enquiries through a simple and user-friendly interface.
+          </p>
+          <ul class="tags">
+            <li>Car Rental</li>
+            <li>Vehicle Booking</li>
+            <li>Travel Services</li>
+            <li>Web Development</li>
+          </ul>
+          <a
+            href="https://www.tarnolrentacar.com/"
+            class="btn btn-primary btn-sm"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            Live Demo
+          </a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT (EQUAL-HEIGHT & RESPONSIVE CARDS) -->
+<section id="contact" class="section">
+  <div class="container">
+    <h2 class="section-title center reveal">Get In Touch</h2>
+    <p class="section-sub reveal">Have a project or an opportunity in mind? Send me a message or connect directly.</p>
+    
+    <div class="contact-grid">
+      <!-- Left Card -->
+      <div class="glass gradient-border contact-info reveal">
+        <div class="contact-card-head">
+          <span class="badge small"><i class="fa-solid fa-circle"></i> Direct Channels</span>
+          <h3>Ahmad Imran</h3>
+          <p class="contact-desc">Full Stack Web Developer — available for freelance web projects, custom platforms, and collaborations.</p>
+        </div>
+
+        <ul class="contact-list">
+          <li>
+            <span class="c-icon"><i class="fa-solid fa-phone"></i></span>
+            <div class="c-detail">
+              <small>Phone / WhatsApp</small>
+              <a href="tel:+923335822910">03335822910</a>
+            </div>
+          </li>
+          <li>
+            <span class="c-icon"><i class="fa-solid fa-envelope"></i></span>
+            <div class="c-detail">
+              <small>Email Address</small>
+              <a href="mailto:imahmadimran.here@gmail.com">imahmadimran.here@gmail.com</a>
+            </div>
+          </li>
+          <li>
+            <span class="c-icon"><i class="fa-brands fa-linkedin-in"></i></span>
+            <div class="c-detail">
+              <small>LinkedIn</small>
+              <a href="https://www.linkedin.com/in/ahmad-imran-here/" target="_blank" rel="noopener">linkedin.com/in/ahmad-imran-here</a>
+            </div>
+          </li>
+          <li>
+            <span class="c-icon"><i class="fa-brands fa-github"></i></span>
+            <div class="c-detail">
+              <small>GitHub</small>
+              <a href="https://github.com/imahmadimranhere-git" target="_blank" rel="noopener">github.com/imahmadimranhere-git</a>
+            </div>
+          </li>
+        </ul>
+
+        <div class="contact-btns">
+          <a class="btn btn-primary magnetic" href="mailto:imahmadimran.here@gmail.com"><i class="fa-solid fa-envelope"></i> Email Me</a>
+          <a class="btn btn-wa magnetic" href="https://wa.me/923335822910" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+          <a class="btn btn-ghost magnetic" href="https://www.linkedin.com/in/ahmad-imran-here/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</a>
+          <a class="btn btn-ghost magnetic" href="https://github.com/imahmadimranhere-git" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
+        </div>
+      </div>
+
+      <!-- Right Card -->
+      <form class="glass gradient-border contact-form reveal" id="contactForm" novalidate data-endpoint="">
+        <div class="contact-card-head">
+          <span class="badge small"><i class="fa-solid fa-paper-plane"></i> Quick Message</span>
+          <h3>Send a Message</h3>
+          <p class="contact-desc">Fill out the details below to compose a direct inquiry.</p>
+        </div>
+
+        <div class="form-fields">
+          <div class="field-row">
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="Your full name" autocomplete="name" required>
+              <small class="err"></small>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+              <small class="err"></small>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="subject">Subject</label>
+            <input id="subject" name="subject" type="text" placeholder="Project inquiry or collaboration" required>
+            <small class="err"></small>
+          </div>
+
+          <div class="field field-grow">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project requirements..." required></textarea>
+            <small class="err"></small>
+          </div>
+        </div>
+
+        <div class="form-submit-wrap">
+          <button type="submit" class="btn btn-primary btn-block magnetic"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- STYLISH PROFESSIONAL FOOTER -->
+<footer class="footer">
+  <div class="footer-glow" aria-hidden="true"></div>
+  <div class="container">
+    <div class="foot-grid">
+      <!-- Column 1: Brand & Bio -->
+      <div class="foot-brand">
+        <a href="#home" class="logo">&lt;Ahmad<span>/&gt;</span></a>
+        <p class="foot-role">Full Stack Web Developer &bull; BS Software Engineering</p>
+        <p class="foot-tagline">Crafting modern, responsive, and scalable web applications with clean code and user-centric design.</p>
+        <div class="foot-status">
+          <span class="status-dot"></span>
+          <span>Available for Web Development Projects</span>
+        </div>
+      </div>
+
+      <!-- Column 2: Navigation -->
+      <div class="foot-col">
+        <h4 class="foot-heading">Navigation</h4>
+        <ul class="foot-links" aria-label="Footer navigation">
+          <li><a href="#home"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
+          <li><a href="#about"><i class="fa-solid fa-chevron-right"></i> About Me</a></li>
+          <li><a href="#skills"><i class="fa-solid fa-chevron-right"></i> Technical Skills</a></li>
+          <li><a href="#projects"><i class="fa-solid fa-chevron-right"></i> Projects</a></li>
+          <li><a href="#contact"><i class="fa-solid fa-chevron-right"></i> Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Direct Contact -->
+      <div class="foot-col">
+        <h4 class="foot-heading">Get In Touch</h4>
+        <ul class="foot-contact-list">
+          <li>
+            <i class="fa-solid fa-envelope"></i>
+            <a href="mailto:imahmadimran.here@gmail.com">imahmadimran.here@gmail.com</a>
+          </li>
+          <li>
+            <i class="fa-brands fa-whatsapp"></i>
+            <a href="https://wa.me/923335822910" target="_blank" rel="noopener">03335822910</a>
+          </li>
+          <li>
+            <i class="fa-solid fa-graduation-cap"></i>
+            <span>Riphah International University</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Socials & Quick CTA -->
+      <div class="foot-col">
+        <h4 class="foot-heading">Connect</h4>
+        <p class="foot-connect-text">Follow my work or start a conversation directly.</p>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/ahmad-imran-here/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://github.com/imahmadimranhere-git" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://wa.me/923335822910" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="mailto:imahmadimran.here@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <p class="copy">&copy; <span id="year">2026</span> <strong>Ahmad Imran</strong>. All rights reserved.</p>
+      <p class="foot-built">Designed &amp; Built with HTML5, CSS3 &amp; Vanilla JavaScript</p>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" class="to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+<script src="js/script.js"></script>
+</body>
+</html>
